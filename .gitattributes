@@ -1,0 +1,10 @@
+# SCM syntax highlighting & preventing 3-way merges
+pixi.lock merge=binary linguist-language=YAML linguist-generated=true
+# 所有文本文件自动检测换行符，入库统一为 LF，工作区按平台转换
+* text=auto
+
+# 对于特定文件强制保持 LF（例如 Shell 脚本）
+*.sh text eol=lf
+
+# 对于特定文件强制保持 CRLF（例如批处理文件）
+*.bat text eol=crlf
